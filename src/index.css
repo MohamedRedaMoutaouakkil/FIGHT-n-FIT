@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gym-black text-gym-white font-body;
+}
+
+.container-main {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-title {
+  @apply font-display text-4xl uppercase tracking-wide text-gym-yellow md:text-5xl;
+}
+
+.title-underline {
+  @apply mt-2 h-1 w-20 rounded bg-gym-yellow;
+}
+
+.motion-card {
+  @apply rounded-xl border border-transparent bg-gym-gray p-6 transition-all duration-300 hover:-translate-y-1 hover:border-gym-yellow hover:shadow-yellow;
+}
+
+.btn-primary {
+  @apply inline-flex min-h-11 items-center justify-center rounded-md bg-gym-yellow px-6 py-3 font-semibold uppercase tracking-wide text-gym-black transition hover:brightness-110;
+}
+
+.btn-outline {
+  @apply inline-flex min-h-11 items-center justify-center rounded-md border border-gym-yellow px-6 py-3 font-semibold uppercase tracking-wide text-gym-yellow transition hover:bg-gym-yellow hover:text-gym-black;
+}
